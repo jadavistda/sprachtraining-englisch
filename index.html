@@ -1025,7 +1025,7 @@ Write a short conclusion: Do the advantages of mobile phones outweigh the disadv
 
 'use strict';
 /* ---------- Grundlagen ---------- */
-const KEY='sprachtraining-englisch-v1', MIN=60e3, GAP=30*MIN, SEC={main:600,rep:240,free:240}, REPS=3;
+const KEY='sprachtraining-englisch-v1', MIN=60e3, GAP=30*MIN, SEC={main:220,rep:110,free:120}, TN=16, REPS=3;
 const STEP=[0,1,3,7,14,28], IDLE=40, TA=['P','S','T','R'], NUM=['null','eins','zwei','drei','vier','fünf','sechs'];
 const SHORT={P:'Präpositionen',S:'he, she, it',T:'Vergangenheit',R:'Rechtschreibung',B:'Satzbau',Z:'Kommas',M:'Fehlersuche'};
 const $=(s,r=document)=>r.querySelector(s), app=$('#app'), nav=$('nav');
@@ -1074,7 +1074,7 @@ function testItems(f){const T=TESTS[f],r=[];
   for(const a of['P','S','T'])lines(T[a]).forEach((l,i)=>r.push(gapItem('x'+f+a+i,null,a,a==='P'?'gap':'verb',a==='P'?[l[0],l[1]]:l)));
   lines(T.W).forEach((l,i)=>r.push({id:'x'+f+'W'+i,area:'R',kind:'chunk',word:l[0],ans:[l[0]].concat(l[2]?[l[2]]:[]),de:l[1],wrong:[]}));
   lines(T.C).forEach((l,i)=>r.push(gapItem('x'+f+'C'+i,null,'R','choice',l)));
-  return[0,1,2,3,4,5].flatMap(i=>[r[i],r[i+6],r[i+12],r[i+18]])}
+  return[0,1,3,4].flatMap(i=>[r[i],r[i+6],r[i+12],r[i+18]])}
 const sform=b=>({be:'is',have:'has',do:'does'}[b]||(/[^aeiou]y$/.test(b)?b.slice(0,-1)+'ies':/(?:s|x|z|ch|sh|o)$/.test(b)?b+'es':b+'s'));
 const edform=b=>b+(/e$/.test(b)?'d':'ed');
 const OPT={t1:`didn't went,don't go;Was;saw;was;told;didn't had,don't have;grew;were;was;didn't wanted,doesn't want;left;weren't,didn't be;wasn't,didn't be;said;stoped,stop;planed,plans;tryed,try;studyed,study;costed,costs;didn't knew,don't know;Do,Were;prefered,prefers;didn't ate,doesn't eat`,
@@ -1103,14 +1103,14 @@ function clean(x){ /* prüft jeden gespeicherten oder eingefügten Stand Feld f�
   if(Array.isArray(x.own))x.own.slice(0,300).forEach((o,i)=>{if(obj(o)&&str(o.w)&&str(o.c))s.own.push({id:/^e_\w+$/.test(o.id)?o.id:'e_i'+i,a:has(AREAS,o.a)&&o.a!=='M'?o.a:'R',w:str(o.w),c:str(o.c),n:str(o.n)})});
   if(obj(x.items))for(const k in x.items){const a=x.items[k];if(Array.isArray(a)&&(ITEMS.has(k)||s.own.some(o=>o.id===k)))s.items[k]=[Math.max(0,Math.min(5,num(a[0])|0)),num(a[1]),num(a[2]),num(a[3]),num(a[4]),num(a[5])]}
   if(obj(x.days))for(const k in x.days){const d=x.days[k];if(isDay(k)&&obj(d))s.days[k]={m:d.m?1:0,r:Math.max(0,num(d.r)|0),last:num(d.last),acc:Array.isArray(d.acc)?d.acc.slice(0,12).map(n=>num(n)):[]}}
-  if(obj(x.tests))for(const f of['A','B','C']){const t=x.tests[f];if(obj(t)&&obj(t.s)){s.tests[f]={d:isDay(t.d)?t.d:s.start,s:{}};for(const a of TA)s.tests[f].s[a]=Math.max(0,Math.min(6,num(t.s[a])))}}
+  if(obj(x.tests))for(const f of['A','B','C']){const t=x.tests[f];if(obj(t)&&obj(t.s)){s.tests[f]={d:isDay(t.d)?t.d:s.start,s:{}};for(const a of TA)s.tests[f].s[a]=Math.max(0,Math.min(4,num(t.s[a])))}}
   if(Array.isArray(x.log))x.log.slice(-200).forEach(l=>{if(obj(l)&&isDay(l.d))s.log.push({d:l.d,k:str(l.k,8),ok:num(l.ok),n:num(l.n)})});
   if(obj(x.codes))for(const c in x.codes)if(has(CODES,c))s.codes[c]=num(x.codes[c]);
   if(obj(x.roll))for(const a in s.roll)if(Array.isArray(x.roll[a]))s.roll[a]=x.roll[a].slice(-40).map(v=>v?1:0);
   if(Array.isArray(x.cards))s.cards=x.cards.filter(c=>has(TOPICS,c));
   const c=x.cur;if(obj(c)&&isDay(c.d)&&['main','rep','free','test'].includes(c.k)&&Array.isArray(c.res)){
     s.cur={k:c.k,ar:has(SHORT,c.ar)?c.ar:'',d:c.d,sec:num(c.sec),n:num(c.n),nw:num(c.nw),form:has(TESTS,c.form)?c.form:'A',retry:Array.isArray(c.retry)?c.retry.filter(r=>obj(r)&&typeof r.id==='string').map(r=>({id:r.id,at:num(r.at)})):[],
-      w:obj(c.w)?{n:num(c.w.n),a:num(c.w.a),b:num(c.w.b),m:num(c.w.m),x:num(c.w.x)}:null,res:c.res.filter(obj).map(r=>({id:str(r.id,40),q:num(r.q),typed:str(r.typed),code:has(CODES,r.code)?r.code:''}))}}
+      w:obj(c.w)?{n:num(c.w.n),a:num(c.w.a),b:num(c.w.b),m:num(c.w.m),x:num(c.w.x)}:null,res:c.res.filter(obj).slice(0,c.k==='test'?TN:400).map(r=>({id:str(r.id,40),q:num(r.q),typed:str(r.typed),code:has(CODES,r.code)?r.code:''}))}}
   return s}
 const CODES={
  sMiss:['-s fehlt','he, she, it: Verb mit -s.'],
@@ -1218,12 +1218,12 @@ function queues(k,nw){const d=today(),n=planDay(),plan=PLAN[n-1],focus=has(TOPIC
     const weak=a=>{const r=S.roll[a]||[];return r.length?r.reduce((x,y)=>x+y,0)/r.length:.5};
     const ids=t=>shuffle(t&&has(TOPICS,t)?TOPICS[t].ids.filter(un):[]),open=new Set(opened(n));
     if(n<=4)TA.slice().sort((x,y)=>weak(x)-weak(y)).map(x=>TRAIN.find(t=>TOPICS[t].area===x)).filter(t=>t!==focus).slice(0,2).forEach(t=>open.add(t));
-    const f=focus&&TOPICS[focus].kind==='forms'?TOPICS[focus].ids.filter(un):ids(focus),ex=ids(EXTRA[n]).slice(0,6);
+    const f=focus&&TOPICS[focus].kind==='forms'?TOPICS[focus].ids.filter(un):ids(focus),ex=ids(EXTRA[n]).slice(0,4);
     const rest=ex.concat(shuffle([...open].filter(t=>t!==focus).flatMap(ids)).filter(id=>!ex.includes(id)).sort((a,b)=>weak(item(a).area)-weak(item(b).area)+(Math.random()-.5)*.5));
     /* Rückstand bremst Neues, sonst verfallen die Abstände */
-    const max=back>=60?4:back>=30?8:back>=15?14:22,B=rest.slice(0,focus?12:24),A=f.slice(0,24-B.length);
+    const max=back>=30?3:back>=15?6:12,B=rest.slice(0,focus?5:12),A=f.slice(0,12-B.length);
     while(A.length||B.length)fresh.push(...A.splice(0,1),...B.splice(0,1));
-    fresh=fresh.slice(0,k==='main'?Math.max(0,max-nw):back>=30?0:24)}
+    fresh=fresh.slice(0,k==='main'?Math.max(0,max-nw):back>=12?0:12)}
   return{fresh,due}}
 
 /* ---------- Ansichten ---------- */
@@ -1241,13 +1241,13 @@ function nextStep(){const r=peek(),t=now();
   if(!r.m)return{k:'main',ready:true};
   if(r.r>=REPS)return{k:null};
   const at=r.last+GAP;return{k:'rep',ready:t>=at||r.last>t,at}}
-const MINI=i=>i?'4':'10';
+const MINI=i=>i?'2':'4';
 const tint=a=>`style="--a:var(--${a})"`;
 function home(){expire();
   if(!S.ready)return intro();
   const n=planDay(),r=peek(),nx=nextStep(),c=S.cur,form={'#B':'B','#C':'C'}[PLAN[n-1]],T=TOPICS[PLAN[n-1]],a=T?T.area:'M';
   const tiles=[0,1,2,3].map(i=>{const done=i?r.r>=i:r.m,cur=!done&&(i?(r.m&&r.r===i-1):true);
-    return`<li class="${done?'done':cur?'now':''}"><b>${done?'✓':form&&!i?'24':MINI(i)}</b><span>${done?(r.acc[i]!=null?r.acc[i]+' %':'fertig'):cur&&i&&!nx.ready?'ab '+hm(nx.at):form&&!i?'Fragen':'min'}</span></li>`}).join('');
+    return`<li class="${done?'done':cur?'now':''}"><b>${done?'✓':form&&!i?TN:MINI(i)}</b><span>${done?(r.acc[i]!=null?r.acc[i]+' %':'fertig'):cur&&i&&!nx.ready?'ab '+hm(nx.at):form&&!i?'Fragen':'min'}</span></li>`}).join('');
   const b=c?`<button class="main" data-a="resume">Weiter</button>`
     :!nx.k?'<p class="goal">Tagesziel erreicht</p>'
     :nx.k==='main'?`<button class="main" data-a="start" data-k="${form?'test':'main'}" data-f="${form||''}">${form?'Test starten':'Runde starten'}</button>`
@@ -1256,20 +1256,20 @@ function home(){expire();
   const late=today()-(S.backup?dnum(dkey(new Date(S.backup))):dnum(S.start))>=7&&Object.keys(S.items).length;
   show(topline()+warn()+`<div ${tint(a)}><h1>${n>28?'Geschafft':'Tag '+n}</h1><p class="lead">${esc(title(n))}${extra(n)?' + '+SHORT[TOPICS[EXTRA[n]].area]:''}</p>
   <ol class="tiles" aria-label="Runden heute">${tiles}</ol>${b}</div>
-  ${PLAN[n-1]==='#W'?`<button class="sec" data-a="go" data-v="write">Heute: Text schreiben</button>`:''}
+  ${PLAN[n-1]==='#W'?`<button class="sec" data-a="go" data-v="write">Extra: Text schreiben</button>`:''}
   ${late?`<button class="sec" data-a="go" data-v="more">Spielstand sichern</button>`:''}
   ${c?'':`<h2>Gezielt üben</h2><div class="areas">${Object.keys(S.roll).map(x=>`<button ${tint(x)} data-a="start" data-k="free" data-ar="${x}"><b>${SHORT[x]}</b><span>${level(x)===null?'neu':level(x)+' %'}</span></button>`).join('')}</div>`}
   ${n>28?resultTable():''}`);
   clearInterval(tick);if(nx.k==='rep'&&!nx.ready)tick=setInterval(()=>{if(view==='home'&&!run&&nextStep().ready)home()},10e3)}
-function intro(){show(topline()+warn()+`<h1>Englisch in vier Wochen</h1><p class="lead">Jeden Tag:</p>
-  <ol class="tiles"><li class="now"><b>10</b><span>min</span></li><li><b>4</b><span>min</span></li><li><b>4</b><span>min</span></li><li><b>4</b><span>min</span></li></ol>
+function intro(){show(topline()+warn()+`<h1>Englisch in vier Wochen</h1><p class="lead">Zehn Minuten am Tag, in vier Runden</p>
+  <ol class="tiles"><li class="now"><b>4</b><span>min</span></li><li><b>2</b><span>min</span></li><li><b>2</b><span>min</span></li><li><b>2</b><span>min</span></li></ol>
   <p>Fehler kommen wieder, bis sie sitzen.</p>
-  ${S.cur?`<button class="main" data-a="resume">Starttest: weiter bei ${S.cur.res.length+1}</button>`:'<button class="main" data-a="begin">Starttest (24 Fragen)</button>'}
+  ${S.cur?`<button class="main" data-a="resume">Starttest: weiter bei ${S.cur.res.length+1}</button>`:`<button class="main" data-a="begin">Starttest (${TN} Fragen)</button>`}
   <button class="sec" data-a="skip">Ohne Test starten</button>
   <p class="small mut">iPhone: erst zum Home-Bildschirm hinzufügen, dann starten.</p>`)}
 function resultTable(){const f=['A','B','C'].filter(x=>S.tests[x]);if(!f.length)return'';const nm={A:'Start',B:'Mitte',C:'Ende'};
   const row=(l,g)=>`<tr><td>${l}</td>${f.map(x=>`<td>${g(S.tests[x].s)}</td>`).join('')}</tr>`;
-  return`<h2>Testergebnisse</h2><table><thead><tr><th>je 6 Punkte</th>${f.map(x=>`<th>${nm[x]}</th>`).join('')}</tr></thead><tbody>${TA.map(a=>row(SHORT[a],s=>s[a])).join('')}${row('<b>Gesamt (24)</b>',s=>'<b>'+Object.values(s).reduce((x,y)=>x+y,0)+'</b>')}</tbody></table>`}
+  return`<h2>Testergebnisse</h2><table><thead><tr><th>je 4 Punkte</th>${f.map(x=>`<th>${nm[x]}</th>`).join('')}</tr></thead><tbody>${TA.map(a=>row(SHORT[a],s=>s[a])).join('')}${row('<b>Gesamt ('+TN+')</b>',s=>'<b>'+Object.values(s).reduce((x,y)=>x+y,0)+'</b>')}</tbody></table>`}
 let planSel=0;
 function plan(){const n=planDay(),done=Object.keys(S.days).filter(k=>S.days[k].m).sort(),d0=planSel||Math.min(n,28);
   const ar=d=>TOPICS[PLAN[d-1]]?TOPICS[PLAN[d-1]].area:'M',safe=seenIds().filter(id=>st(id)[0]>=3).length;
@@ -1317,7 +1317,7 @@ function mark(){tock();if(run&&!document.hidden)run.t0=now()}
 document.addEventListener('visibilitychange',()=>{if(run){document.hidden?(tock(),save()):run.t0=now()}else if(!document.hidden&&view==='home')home()});
 addEventListener('pagehide',()=>{if(run){tock();save()}});
 function head(a){const c=S.cur,tot=SEC[c.k],t=c.k==='test',ar=a||(run.it?run.it.area:'M');document.body.style.setProperty('--a',`var(--${ar})`);
-  return`<div class="runhead"><button data-a="pause" aria-label="${c.k==='free'?'Beenden':'Pause'}">✕</button><div class="bar" aria-hidden="true"><i style="width:${Math.min(100,t?c.res.length/24*100:c.sec/tot*100)}%"></i></div><span>${t?`${c.res.length+1}/24`:Math.max(1,Math.ceil((tot-c.sec)/60))+' min'}</span></div>`}
+  return`<div class="runhead"><button data-a="pause" aria-label="${c.k==='free'?'Beenden':'Pause'}">✕</button><div class="bar" aria-hidden="true"><i style="width:${Math.min(100,t?c.res.length/TN*100:c.sec/tot*100)}%"></i></div><span>${t?`${c.res.length+1}/${TN}`:Math.max(1,Math.ceil((tot-c.sec)/60))+' min'}</span></div>`}
 function pick(){const c=S.cur,r=run,ok=id=>item(id)&&!r.recent.slice(-4).includes(id),take=q=>{const i=q.findIndex(ok);return i<0?null:q.splice(i,1)[0]};
   const ri=c.retry.findIndex(x=>x.at<=c.n&&ok(x.id));if(ri>=0)return c.retry.splice(ri,1)[0].id;
   let id=c.k!=='main'?c.n%4<3:c.n%3===2||c.n%3===1&&r.due.length>15;
@@ -1327,7 +1327,7 @@ function pick(){const c=S.cur,r=run,ok=id=>item(id)&&!r.recent.slice(-4).include
   if(!id)id=PLAN[planDay()-1]==='#W'?old()||neu():neu()||old();
   return id||TOPICS.s1.ids[0]}
 function next(){const c=S.cur;mark();if(c.sec>=SEC[c.k]&&c.res.length)return finish();
-  if(c.k==='main'&&!c.w&&c.sec>=SEC.main/2)return writeTask();
+  if(c.k==='main'&&!c.w&&planDay()%2===0&&c.sec>=90)return writeTask();
   const id=pick(),it=item(id);run.recent.push(id);if(run.recent.length>10)run.recent.shift();
   if(it.topic&&!S.cards.includes(it.topic)){S.cards.push(it.topic);save();return card(it.topic,()=>ask(it))}
   ask(it)}
@@ -1395,7 +1395,7 @@ function met(m,t){const x=norm(t)+' ',w=x.toLowerCase().match(/[a-z']+/g)||[];
   return m.split(',').some(p=>new RegExp('(?:^|[^a-z])'+p.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![a-z])','i').test(x))}
 const need=m=>/^P\d$/.test(m)?m[1]+'× Vergangenheit':/^S\d$/.test(m)?m[1]+'× Verb mit -s':m==='F'?', and / , but / , so':m.split(',').join(' / ');
 const freeNo=()=>(planDay()-1)%FREE.length;
-function writeTask(){const F=FREE[freeNo()];mark();run.cap=240;run.w=null;
+function writeTask(){const F=FREE[freeNo()];mark();run.cap=300;run.w=null;
   show(head('B')+`<p class="ask">Zwei bis drei Sätze schreiben</p><p class="en" style="font-size:23px;margin-bottom:10px">${esc(F.q)}</p>${chips(F.must)}
   <form data-f="free"><textarea id="fr" aria-label="Text" style="min-height:120px" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="900"></textarea><button class="main">Prüfen</button></form><div id="chk" aria-live="polite"></div>`,true);$('#fr').focus({preventScroll:true})}
 function checkFree(t){const F=FREE[freeNo()],n=(t.match(/[A-Za-z']+/g)||[]).length;if(n<10){$('#chk').innerHTML='<p>Noch zu kurz.</p>';return}
@@ -1429,19 +1429,19 @@ function tapWord(b){if(run.done||$('#in'))return;const it=run.it,t=it.toks[+b.da
     slot.innerHTML=`<p>${t.bad?'✓ Gefunden.':'Hier steckt er.'} Verbessern:</p>`+INPUT('Korrektur');$('#in').focus()}
   else{run.miss=1;run.code='find';run.first=t.w;b.classList.add('miss');b.disabled=true;slot.innerHTML=`<p>Passt. Tipp: ${pill(it.area)}</p>`}}
 /* Test: eine Antwort, keine Hilfe */
-function nextTest(){const c=S.cur;mark();if(c.res.length>=24)return finishTest();ask(run.items[c.res.length],true)}
+function nextTest(){const c=S.cur;mark();if(c.res.length>=TN)return finishTest();ask(run.items[c.res.length],true)}
 function testAnswer(v,ok){const it=run.it,c=S.cur;c.res.push({id:it.id,q:ok?1:0,typed:v,code:ok?'':diagnose(it,v)});save();nextTest()}
 function finishTest(){const c=S.cur,its=run.items,s={P:0,S:0,T:0,R:0};c.res.forEach((r,i)=>{s[its[i].area]+=r.q});
   c.res.forEach((r,i)=>{const l=S.roll[its[i].area];l.push(r.q);if(l.length>40)l.shift();if(r.code)S.codes[r.code]=(S.codes[r.code]||0)+1;if(!r.q)S.items[r.id]=[0,today(),1,1,today(),1]});
   const sum=Object.values(s).reduce((a,b)=>a+b,0),prev={B:'A',C:S.tests.B?'B':'A'}[c.form],old=prev&&S.tests[prev];
   S.tests[c.form]={d:c.d,s};S.ready=true;
-  if(c.form!=='A'){const d=day();d.m=1;d.last=now();d.acc[0]=pct(sum,24)}
+  {const d=day();d.m=1;d.last=now();d.acc[0]=pct(sum,TN)}
   S.cur=null;run=null;save();
   const weak=Object.keys(s).sort((a,b)=>s[a]-s[b])[0],wrong=c.res.map((r,i)=>[r,its[i]]).filter(x=>!x[0].q);
   const start=S.tests.A,all=o=>Object.values(o.s).reduce((a,b)=>a+b,0);
-  const go1=`<button class="main" data-a="go" data-v="home">${c.form==='A'?'Zu Tag eins':'Fertig'}</button>`;
-  show(`<p class="lead">${{A:'Starttest',B:'Zwischentest',C:'Abschlusstest'}[c.form]}</p><h1 class="big" tabindex="-1">${sum}<small> von 24</small></h1>${old?`<p>Vorher ${all(old)}${c.form==='C'&&start&&prev!=='A'?', Start '+all(start):''}</p>`:''}
-  ${rows(Object.keys(s).map(a=>[a,s[a],6]))}<p>${sum===24?'Alles korrekt.':`Schwerpunkt: <b>${SHORT[weak]}</b>`}</p>${go1}
+  const go1=`<button class="main" data-a="go" data-v="home">Fertig</button>`;
+  show(`<p class="lead">${{A:'Starttest',B:'Zwischentest',C:'Abschlusstest'}[c.form]}</p><h1 class="big" tabindex="-1">${sum}<small> von ${TN}</small></h1>${old?`<p>Vorher ${all(old)}${c.form==='C'&&start&&prev!=='A'?', Start '+all(start):''}</p>`:''}
+  ${rows(Object.keys(s).map(a=>[a,s[a],4]))}<p>${sum===TN?'Alles korrekt.':`Schwerpunkt: <b>${SHORT[weak]}</b>`}</p>${go1}
   ${wrong.length?`<details class="box"><summary class="sec">Fehler ansehen (${wrong.length})</summary><ul class="err">${wrong.map(([r,it])=>`<li><p class="en">${solved(it)}</p><span class="sign"><del>${esc(r.typed)}</del></span></li>`).join('')}</ul></details>`:''}`,true);$('h1').focus({preventScroll:true})}
 const rows=l=>`<div class="rows">${l.map(([a,x,y])=>`<div ${tint(a)}><span>${SHORT[a]}</span><i aria-hidden="true"><b style="width:${pct(x,y)}%"></b></i><span>${x}/${y}</span></div>`).join('')}</div>`;
 const grade=p=>p>=90?'sicher':p>=75?'weitgehend sicher':p>=50?'teilweise sicher':'ansatzweise sicher';
@@ -1544,8 +1544,8 @@ async function exportCode(){S.backup=now();save();const c=enc(JSON.stringify(S))
 function importCode(){let s=null;try{s=clean(JSON.parse(dec($('#bk').value)))}catch(e){}
   if(!s){const x=$('[data-a=import]');x.textContent='Code ungültig';return}S=s;save();more('Spielstand geladen.')}
 function ics(ts){const d=new Date(now()),day0=dkey(d).replace(/-/g,''),stamp=d.toISOString().replace(/[-:]|\.\d+/g,'');
-  return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Sprachtraining Englisch//DE',...ts.flatMap((t,i)=>{const[h,m]=t.split(':').map(Number),e=h*60+m+(i?5:12);
-    return['BEGIN:VEVENT',`UID:${day0}-${i}@sprachtraining`,`DTSTAMP:${stamp}`,`DTSTART:${day0}T${p2(h)}${p2(m)}00`,`DURATION:PT${e-h*60-m}M`,'RRULE:FREQ=DAILY;COUNT=28',`SUMMARY:Englisch: ${i?'Wiederholung '+i+' (4 min)':'Lernrunde (10 min)'}`,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Englisch','TRIGGER:PT0M','END:VALARM','END:VEVENT']}),'END:VCALENDAR',''].join('\r\n')}
+  return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Sprachtraining Englisch//DE',...ts.flatMap((t,i)=>{const[h,m]=t.split(':').map(Number),e=h*60+m+(i?2:4);
+    return['BEGIN:VEVENT',`UID:${day0}-${i}@sprachtraining`,`DTSTAMP:${stamp}`,`DTSTART:${day0}T${p2(h)}${p2(m)}00`,`DURATION:PT${e-h*60-m}M`,'RRULE:FREQ=DAILY;COUNT=28',`SUMMARY:Englisch: ${i?'Wiederholung '+i+' (2 min)':'Lernrunde (4 min)'}`,'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Englisch','TRIGGER:PT0M','END:VALARM','END:VEVENT']}),'END:VCALENDAR',''].join('\r\n')}
 function download(name,type,txt){const u=URL.createObjectURL(new Blob([txt],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3e4)}
 
 /* ---------- Ereignisse ---------- */
