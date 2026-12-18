@@ -1,0 +1,864 @@
+PAKET: Englisch 11 – Fehlerschwerpunkte
+KENNUNG: englisch11-fehlerschwerpunkte
+FACH: Englisch
+ZEITDRUCK: normal
+
+=== TRAINER 1 ===
+NAME: Nell
+THEMA: Rechtschreibung: Wörter für Analyse und Kommentar
+HALLO: Ahoy! I'm Nell. My net catches every wrong letter.
+HALLO: Show me how well you spell!
+SIEG: Not a single letter out of place. Well done!
+NIEDERLAGE: A few letters got away. Look at them again and come back.
+REVANCHE: My net is mended. Another round?
+
+FRAGE: Type the English word for „obwohl“.
+ANTWORT: although
+FALSCH: althought | allthough | altough
+
+FRAGE: Type the English word for „unabhängig“.
+ANTWORT: independent
+FALSCH: independant | independend | indipendent
+
+FRAGE: Type the English word for „Entscheidung“.
+ANTWORT: decision
+FALSCH: desicion | dicision | decission
+
+FRAGE: Type the English word for „Figur (im Text)“.
+ANTWORT: character
+FALSCH: charakter | charachter | caracter
+
+FRAGE: Type the English word for „Aussehen, Erscheinung“.
+ANTWORT: appearance
+FALSCH: appearence | apperance | appereance
+
+FRAGE: Type the English word for „außerdem“.
+ANTWORT: furthermore
+FALSCH: futhermore | furthermor | further more
+
+FRAGE: Type the English word for „völlig“.
+ANTWORT: completely
+FALSCH: completly | compleatly | completley
+
+FRAGE: Type the English word for „erfolgreich“.
+ANTWORT: successful
+FALSCH: succesful | successfull | sucessful
+
+FRAGE: Type the English word for „verlegen, beschämt“.
+ANTWORT: embarrassed
+FALSCH: embarassed | embarrased | embarresed
+
+FRAGE: Type the English word for „enttäuscht“.
+ANTWORT: disappointed
+FALSCH: dissapointed | disapointed | disappointet
+
+FRAGE: Type the English word for „verstehen“.
+ANTWORT: understand
+FALSCH: understant | unterstand | understend
+
+FRAGE: Type the English word for „Beleg, Beweis“.
+ANTWORT: evidence
+FALSCH: evidenz | evidance | evidents
+
+FRAGE: Type the English word for „Unabhängigkeit“.
+ANTWORT: independence
+FALSCH: independance | independents | indipendence
+
+FRAGE: Type the English word for „Eigenschaft, Merkmal“.
+ANTWORT: characteristic
+FALSCH: charakteristic | caracteristic | characteristik
+
+FRAGE: Type the English word for „Erzähler“.
+ANTWORT: narrator
+FALSCH: narrater | narattor | narator
+
+FRAGE: Type the English word for „zusätzlich“.
+ANTWORT: additionally
+FALSCH: additionaly | aditionally | additionelly
+
+FRAGE: Type the English word for „rebellisch“.
+ANTWORT: rebellious
+FALSCH: rebellous | rebelious | rebellius
+
+FRAGE: Type the English word for „ernsthaft“.
+ANTWORT: seriously
+FALSCH: seriosly | seriousely | serioussly
+
+FRAGE: Type the English word for „glauben“.
+ANTWORT: believe
+FALSCH: belive | beleive | believ
+
+FRAGE: Type the English word for „besonders“.
+ANTWORT: particularly
+FALSCH: particulary | particulerly | partically
+
+FRAGE: Type the English word for „selbstverständlich (zwei Wörter)“.
+ANTWORT: of course
+FALSCH: off course | of cause | of curse
+
+FRAGE: Type the English word for „geschrieben“.
+ANTWORT: written
+FALSCH: writen | writtn | writted
+
+FRAGE: Type the English word for „wichtig“.
+ANTWORT: important
+FALSCH: importent | importand | inportant
+
+FRAGE: Type the English word for „Druck“.
+ANTWORT: pressure
+FALSCH: presure | preassure | pressur
+
+FRAGE: Type the English word for „Tochter“.
+ANTWORT: daughter
+FALSCH: doughter | daugther | dauther
+
+FRAGE: Type the English word for „Nationalität“.
+ANTWORT: nationality
+FALSCH: nationallity | nationalitie | natinality
+
+FRAGE: Type the English word for „neugierig“.
+ANTWORT: curious
+FALSCH: couriose | curios | curius
+
+FRAGE: Type the English word for „äußerst“.
+ANTWORT: extremely
+FALSCH: extremly | extreamly | extremley
+
+FRAGE: Type the English word for „Reise“.
+ANTWORT: journey
+FALSCH: jorney | journy | jurney
+
+FRAGE: Type the English word for „anders, verschieden“.
+ANTWORT: different
+FALSCH: diffrent | diferent | differend
+
+FRAGE: Type the English word for „Meinung“.
+ANTWORT: opinion
+FALSCH: opinon | oppinion | openion
+
+FRAGE: Type the English word for „veröffentlicht“.
+ANTWORT: published
+FALSCH: publisht | publiced | publishd
+
+FRAGE: Type the English word for „Beschreibung“.
+ANTWORT: description
+FALSCH: discription | describtion | descripton
+
+FRAGE: Type the English word for „naiv“.
+ANTWORT: naive
+FALSCH: naiv | naife | nayve
+
+FRAGE: Type the English word for „ob (Wetter klingt ähnlich)“.
+ANTWORT: whether
+FALSCH: wether | weather | wheter
+
+FRAGE: Type the English word for „traditionell“.
+ANTWORT: traditional
+FALSCH: traditionel | tradicional | traditionall
+
+FRAGE: Type the English word for „eifersüchtig“.
+ANTWORT: jealous
+FALSCH: jelous | jealouse | gelous
+
+FRAGE: Type the English word for „Verhalten (britisch)“.
+ANTWORT: behaviour
+AUCH RICHTIG: behavior
+FALSCH: behavoir | beheviour | behaviur
+
+=== TRAINER 2 ===
+NAME: Finn
+THEMA: he, she, it: Verbform, do und does, Infinitiv und -ing
+HALLO: Hi, I'm Finn. He, she, it ... what comes next?
+SIEG: Every verb was right. Impressive!
+NIEDERLAGE: Check the subject first, then the verb. Try again!
+REVANCHE: Ready to check your verbs once more?
+
+FRAGE: The narrator ___ (feel) lonely. „Der Erzähler fühlt sich einsam.“
+ANTWORT: feels
+FALSCH: feel | feeling | is feel
+
+FRAGE: This quotation ___ (show) her fear. „Dieses Zitat zeigt ihre Angst.“
+ANTWORT: shows
+FALSCH: show | showing | is show
+
+FRAGE: He ___ (not / want) to talk. „Er will nicht reden.“
+ANTWORT: doesn't want
+AUCH RICHTIG: does not want
+FALSCH: don't want | doesn't wants | not wants
+
+FRAGE: The parents ___ (not / listen). „Die Eltern hören nicht zu.“
+ANTWORT: don't listen
+AUCH RICHTIG: do not listen
+FALSCH: doesn't listen | don't listens | not listen
+
+FRAGE: Everybody ___ (need) support. „Jeder braucht Unterstützung.“
+ANTWORT: needs
+FALSCH: need | needing | are needing
+
+FRAGE: Nobody ___ (know) the truth. „Niemand kennt die Wahrheit.“
+ANTWORT: knows
+FALSCH: know | knowing | are knowing
+
+FRAGE: The child ___ (have) no choice. „Das Kind hat keine Wahl.“
+ANTWORT: has
+FALSCH: have | haves | is have
+
+FRAGE: She ___ (try) to please her parents. „Sie versucht, ihren Eltern zu gefallen.“
+ANTWORT: tries
+FALSCH: try | trys | tryes
+
+FRAGE: The relationship ___ (become) worse. „Die Beziehung wird schlechter.“
+ANTWORT: becomes
+FALSCH: become | is become | becoms
+
+FRAGE: Her words ___ (make) him angry. „Ihre Worte machen ihn wütend.“
+ANTWORT: make
+FALSCH: makes | is making | maked
+
+FRAGE: The author ___ (use) short sentences. „Der Autor benutzt kurze Sätze.“
+ANTWORT: uses
+FALSCH: use | using | is use
+
+FRAGE: People ___ (be) often too strict. „Menschen sind oft zu streng.“
+ANTWORT: are
+FALSCH: is | was | be
+
+FRAGE: The looks he ___ (get) are unfriendly. „Die Blicke, die er bekommt, sind unfreundlich.“
+ANTWORT: gets
+FALSCH: get | getting | is get
+
+FRAGE: What ___ (do) this scene tell us? „Was sagt uns diese Szene?“
+ANTWORT: does
+FALSCH: do | is | are
+
+FRAGE: The girl who ___ (live) there is shy. „Das Mädchen, das dort wohnt, ist schüchtern.“
+ANTWORT: lives
+FALSCH: live | living | is live
+
+FRAGE: She ___ (refuse) to help. „Sie weigert sich zu helfen.“
+ANTWORT: refuses
+FALSCH: refuse | refusing | is refuse
+
+FRAGE: It ___ (seem) that he is unsure. „Es scheint, dass er unsicher ist.“
+ANTWORT: seems
+FALSCH: seem | is seem | seeming
+
+FRAGE: One of the reasons ___ (be) fear. „Einer der Gründe ist Angst.“
+ANTWORT: is
+FALSCH: are | were | be
+
+FRAGE: He ___ (criticise) the school system. „Er kritisiert das Schulsystem.“
+ANTWORT: criticises
+AUCH RICHTIG: criticizes
+FALSCH: criticise | criticising | is criticise
+
+FRAGE: My parents ___ (trust) me. „Meine Eltern vertrauen mir.“
+ANTWORT: trust
+FALSCH: trusts | trusting | are trust
+
+FRAGE: She can ___ (decide) alone. „Sie kann allein entscheiden.“
+ANTWORT: decide
+FALSCH: decides | to decide | deciding
+
+FRAGE: He stopped ___ (try). „Er hörte auf, es zu versuchen.“
+ANTWORT: trying
+FALSCH: to trying | tries | tried
+
+FRAGE: She is scared of ___ (fail). „Sie hat Angst zu versagen.“
+ANTWORT: failing
+FALSCH: to fail | fail | fails
+
+FRAGE: They let their son ___ (go). „Sie lassen ihren Sohn gehen.“
+ANTWORT: go
+FALSCH: to go | going | goes
+
+FRAGE: He wants her ___ (stay). „Er will, dass sie bleibt.“
+ANTWORT: to stay
+FALSCH: stay | stays | that she stays
+
+FRAGE: She warns him not ___ (lie). „Sie warnt ihn, nicht zu lügen.“
+ANTWORT: to lie
+FALSCH: lie | lying | lies
+
+FRAGE: He avoids ___ (talk) about it. „Er vermeidet es, darüber zu reden.“
+ANTWORT: talking
+FALSCH: to talk | talk | talks
+
+FRAGE: Every mistake ___ (teach) us something. „Jeder Fehler lehrt uns etwas.“
+ANTWORT: teaches
+FALSCH: teach | teachs | is teach
+
+FRAGE: Build the sentence: „Er versteht die Frage nicht.“
+SATZ: He doesn't understand the question.
+EXTRA: understands | don't
+
+FRAGE: Build the sentence: „Warum fühlt sie sich so einsam?“
+SATZ: Why does she feel so lonely?
+EXTRA: feels | do
+
+FRAGE: Build the sentence: „Jeder macht manchmal Fehler.“
+SATZ: Everybody makes mistakes sometimes.
+EXTRA: make | do
+
+FRAGE: Build the sentence: „Die Geschichte endet nicht glücklich.“
+SATZ: The story doesn't end happily.
+EXTRA: ends | happy
+
+=== TRAINER 3 ===
+NAME: Hazel
+THEMA: Präpositionen, Wortwahl, Artikel und Pronomen
+HALLO: I'm Hazel. Small words can change everything.
+HALLO: Can you find the right ones?
+SIEG: You know your small words very well!
+NIEDERLAGE: Learn the words together: afraid of, depend on. Then come back.
+REVANCHE: Let's see if the small words are safe now.
+
+FRAGE: ___ my opinion, rules help. „Meiner Meinung nach …“
+ANTWORT: In
+FALSCH: For | After | At
+
+FRAGE: ___ the other hand, rules can hurt. „Andererseits …“
+ANTWORT: On
+FALSCH: In | At | By
+
+FRAGE: She is afraid ___ losing him. „Angst haben vor“
+ANTWORT: of
+FALSCH: from | for | about
+
+FRAGE: He wants to live ___ his own. „allein“
+ANTWORT: on
+FALSCH: by | for | at
+
+FRAGE: the relationship ___ father and son „die Beziehung zwischen“
+ANTWORT: between
+FALSCH: of | from | under
+
+FRAGE: This is a good example ___ courage. „ein Beispiel für“
+ANTWORT: of
+FALSCH: for | from | on
+
+FRAGE: Are you sure ___ your decision? „sicher sein bei“
+ANTWORT: of
+AUCH RICHTIG: about
+FALSCH: on | with | in
+
+FRAGE: Her novel was inspired ___ real life. „inspiriert von“
+ANTWORT: by
+FALSCH: from | of | through
+
+FRAGE: He is an outsider ___ this group. „ein Außenseiter für, gegenüber“
+ANTWORT: to
+FALSCH: for | at | on
+
+FRAGE: She forces him ___ doing it. „ihn dazu zwingen“
+ANTWORT: into
+FALSCH: to | for | at
+
+FRAGE: He developed ___ a leader. „sich entwickeln zu“
+ANTWORT: into
+FALSCH: to | at | for
+
+FRAGE: Hold on ___ your dreams! „festhalten an“
+ANTWORT: to
+FALSCH: at | on | by
+
+FRAGE: the disadvantage ___ this plan „der Nachteil von“
+ANTWORT: of
+FALSCH: from | by | at
+
+FRAGE: the opposite ___ freedom „das Gegenteil von“
+ANTWORT: of
+FALSCH: from | to | for
+
+FRAGE: She stays in contact ___ old friends. „in Kontakt mit“
+ANTWORT: with
+FALSCH: to | at | by
+
+FRAGE: Look ___ her face. „ansehen“
+ANTWORT: at
+FALSCH: on | to | in
+
+FRAGE: What does she mean ___ this? „Was meint sie damit?“
+ANTWORT: by
+FALSCH: with | of | at
+
+FRAGE: There is fear ___ his face. „in seinem Gesicht“
+ANTWORT: on
+FALSCH: in | at | by
+
+FRAGE: ___ the beginning, they are friends. „Am Anfang …“
+ANTWORT: At
+AUCH RICHTIG: In
+FALSCH: On | By | For
+
+FRAGE: ___ the same time, he feels guilty. „Gleichzeitig …“
+ANTWORT: At
+FALSCH: In | On | By
+
+FRAGE: She is married ___ a musician. „verheiratet mit“
+ANTWORT: to
+FALSCH: with | by | of
+
+FRAGE: He has trust ___ you. „Vertrauen in“
+ANTWORT: in
+FALSCH: to | on | at
+
+FRAGE: the reason ___ his anger „der Grund für“
+ANTWORT: for
+FALSCH: of | from | to
+
+FRAGE: Everybody came except ___ Tom. „außer“
+ANTWORT: for
+FALSCH: of | from | with
+
+FRAGE: more freedom ___ before „mehr Freiheit als vorher“
+ANTWORT: than
+FALSCH: then | as | like
+
+FRAGE: I don't know ___ he is right. „ob“
+ANTWORT: if
+AUCH RICHTIG: whether
+FALSCH: when | that | weather
+
+FRAGE: He is ___ first-year student. „unbestimmter Artikel“
+ANTWORT: a
+FALSCH: an | one | the
+
+FRAGE: She is ___ independent person. „unbestimmter Artikel“
+ANTWORT: an
+FALSCH: a | one | the
+
+FRAGE: This is useful ___. „Rat“ (ohne Mehrzahl)
+ANTWORT: advice
+FALSCH: advices | advise | an advice
+
+FRAGE: They ___ their own decisions. „Entscheidungen treffen“
+ANTWORT: make
+AUCH RICHTIG: take
+FALSCH: do | meet | hit
+
+FRAGE: He ___ a mistake. „machte einen Fehler“
+ANTWORT: made
+FALSCH: did | maked | makes
+
+FRAGE: She doesn't lose her ___. „Geduld“
+ANTWORT: patience
+FALSCH: patient | patients | pacience
+
+FRAGE: She has a lot of ___. „Selbstvertrauen“
+ANTWORT: confidence
+AUCH RICHTIG: self-confidence
+FALSCH: confident | selfconfident | confidents
+
+FRAGE: The girl, ___ is only ten, works hard. „die“
+ANTWORT: who
+FALSCH: which | what | she
+
+FRAGE: a book ___ changed my life „das“
+ANTWORT: that
+AUCH RICHTIG: which
+FALSCH: who | what | it
+
+FRAGE: He blames ___ for the accident. „sich selbst“
+ANTWORT: himself
+FALSCH: hisself | him self | his
+
+FRAGE: Build the sentence: „Er ist alt genug, um selbst zu entscheiden.“
+SATZ: He is old enough to decide on his own.
+EXTRA: for | alone
+
+FRAGE: Build the sentence: „Es hängt von der Situation ab.“
+SATZ: It depends on the situation.
+EXTRA: from | of
+
+FRAGE: Build the sentence: „Was ist der Unterschied zwischen ihnen?“
+SATZ: What is the difference between them?
+EXTRA: from | under
+
+=== TRAINER 4 ===
+NAME: Karim
+THEMA: Zeiten: simple past, present perfect, if-Sätze
+HALLO: I'm Karim. I travel through time.
+HALLO: Yesterday, since, ago: do you know the signs?
+SIEG: You never got lost in time. Great!
+NIEDERLAGE: Look for the time signals and try again.
+REVANCHE: Time for another journey?
+
+FRAGE: Last year she ___ (leave) home. „Letztes Jahr verließ sie ihr Zuhause.“
+ANTWORT: left
+FALSCH: leaved | has left | leaves
+
+FRAGE: He didn't ___ (tell) the truth. „Er sagte nicht die Wahrheit.“
+ANTWORT: tell
+FALSCH: told | telled | tells
+
+FRAGE: I have never ___ (see) him cry. „Ich habe ihn nie weinen sehen.“
+ANTWORT: seen
+FALSCH: saw | see | seed
+
+FRAGE: She ___ (live) here since 2020. „Sie wohnt hier seit 2020.“
+ANTWORT: has lived
+AUCH RICHTIG: has been living
+FALSCH: lives | lived | is living
+
+FRAGE: When I was ten, I ___ (want) a dog. „Als ich zehn war, wollte ich einen Hund.“
+ANTWORT: wanted
+FALSCH: want | have wanted | wants
+
+FRAGE: If I ___ (have) time, I would help. „Wenn ich Zeit hätte, würde ich helfen.“
+ANTWORT: had
+FALSCH: would have | have | has
+
+FRAGE: If you ___ (close) the door, it would be quiet. „Wenn du die Tür schließen würdest, wäre es ruhig.“
+ANTWORT: closed
+FALSCH: would close | close | closes
+
+FRAGE: He ___ (grow) up in Italy. „Er wuchs in Italien auf.“
+ANTWORT: grew
+FALSCH: growed | grown | has grown
+
+FRAGE: My aunt ___ (teach) me to swim when I was six. „Meine Tante brachte mir das Schwimmen bei.“
+ANTWORT: taught
+FALSCH: teached | tought | has taught
+
+FRAGE: They ___ (not / have) a car in 1990. „Sie hatten 1990 kein Auto.“
+ANTWORT: didn't have
+AUCH RICHTIG: did not have
+FALSCH: don't have | didn't had | hadn't have
+
+FRAGE: She has already ___ (learn) a lot. „Sie hat schon viel gelernt.“
+ANTWORT: learned
+AUCH RICHTIG: learnt
+FALSCH: learn | learns | learning
+
+FRAGE: The story was ___ (write) in 1950. „Die Geschichte wurde 1950 geschrieben.“
+ANTWORT: written
+FALSCH: wrote | writed | writing
+
+FRAGE: Then he ___ (choose) the blue one. „Dann wählte er den blauen.“
+ANTWORT: chose
+FALSCH: choosed | chosen | choose
+
+FRAGE: We ___ (be) best friends since 2015. „Wir sind seit 2015 beste Freunde.“
+ANTWORT: have been
+FALSCH: are | were | had been
+
+FRAGE: Two days ago he ___ (lose) his keys. „Vor zwei Tagen verlor er seine Schlüssel.“
+ANTWORT: lost
+FALSCH: losed | has lost | loses
+
+FRAGE: She ___ (throw) the letter away and left. „Sie warf den Brief weg und ging.“
+ANTWORT: threw
+FALSCH: throwed | thrown | through
+
+FRAGE: I ___ (read) when the phone rang. „Ich las gerade, als das Telefon klingelte.“
+ANTWORT: was reading
+FALSCH: am reading | were reading | have read
+
+FRAGE: He was sad because she ___ (forget) his birthday. „… weil sie seinen Geburtstag vergessen hatte.“
+ANTWORT: had forgotten
+AUCH RICHTIG: forgot
+FALSCH: has forgotten | had forgot | forgets
+
+FRAGE: Why ___ (do) they stop yesterday? „Warum hielten sie gestern an?“
+ANTWORT: did
+FALSCH: do | does | were
+
+FRAGE: Have you ever ___ (be) to London? „Warst du jemals in London?“
+ANTWORT: been
+FALSCH: was | were | be
+
+FRAGE: In the story, the hero ___ (die) at the end. (Analyse: simple present) „Der Held stirbt am Ende.“
+ANTWORT: dies
+FALSCH: died | die | is die
+
+FRAGE: The bus ___ (stop) and we got off. „Der Bus hielt an.“
+ANTWORT: stopped
+FALSCH: stoped | stops | has stopped
+
+FRAGE: I ___ (not / see) him last week. „Ich sah ihn letzte Woche nicht.“
+ANTWORT: didn't see
+AUCH RICHTIG: did not see
+FALSCH: haven't seen | didn't saw | don't see
+
+FRAGE: He would be happier if she ___ (stay). „… wenn sie bliebe.“
+ANTWORT: stayed
+FALSCH: would stay | stays | stay
+
+FRAGE: They ___ (pay) for everything last night. „Sie bezahlten gestern Abend alles.“
+ANTWORT: paid
+FALSCH: payed | have paid | pay
+
+FRAGE: She has ___ (take) my book. „Sie hat mein Buch genommen.“
+ANTWORT: taken
+FALSCH: took | taked | take
+
+FRAGE: What ___ (happen) last night? „Was ist gestern Abend passiert?“
+ANTWORT: happened
+FALSCH: has happened | did happen | happens
+
+FRAGE: We ___ (be) very nervous before the test yesterday. „Wir waren gestern sehr nervös.“
+ANTWORT: were
+FALSCH: was | are | where
+
+FRAGE: He ___ (bring) me flowers yesterday. „Er brachte mir gestern Blumen.“
+ANTWORT: brought
+FALSCH: bringed | brang | has brought
+
+FRAGE: She has ___ (speak) to him. „Sie hat mit ihm gesprochen.“
+ANTWORT: spoken
+FALSCH: spoke | speaked | speak
+
+FRAGE: Build the sentence: „Sie ging gestern nicht zur Schule.“
+SATZ: She didn't go to school yesterday.
+EXTRA: went | not
+
+FRAGE: Build the sentence: „Hast du ihn letzte Woche getroffen?“
+SATZ: Did you meet him last week?
+EXTRA: met | have
+
+FRAGE: Build the sentence: „Wenn ich reich wäre, würde ich reisen.“
+SATZ: If I were rich, I would travel.
+EXTRA: would be | am
+
+=== TRAINER 5 ===
+NAME: Skye
+THEMA: Kommas und Satzreihenfolge
+HALLO: I'm Skye. The wind blew my sentences apart.
+HALLO: Can you put them back together?
+SIEG: Every word and every comma is in place. Thank you!
+NIEDERLAGE: Remember: subject before verb. Come back soon.
+REVANCHE: The wind is back. Help me again?
+
+FRAGE: Which sentence is correct? „Er war müde, aber er arbeitete weiter.“
+ANTWORT: He was tired, but he kept working.
+FALSCH: He was tired but, he kept working. | He was, tired but he kept working. | He was tired but he, kept working.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Es regnete, also blieben wir zu Hause.“
+ANTWORT: It was raining, so we stayed at home.
+FALSCH: It was raining so, we stayed at home. | It was, raining so we stayed at home. | It was raining so we, stayed at home.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Sie kocht, und er deckt den Tisch.“
+ANTWORT: She cooks dinner, and he sets the table.
+FALSCH: She cooks dinner and, he sets the table. | She cooks, dinner and he sets the table. | She cooks dinner and he, sets the table.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Beeil dich, oder du verpasst den Bus.“
+ANTWORT: Hurry up, or you will miss the bus.
+FALSCH: Hurry up or, you will miss the bus. | Hurry, up or you will miss the bus. | Hurry up or you, will miss the bus.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Zum Beispiel hilft sie ihm.“
+ANTWORT: For example, she helps him.
+FALSCH: For, example she helps him. | For example she, helps him. | For example she helps, him.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Einerseits ist er nett.“
+ANTWORT: On the one hand, he is kind.
+FALSCH: On the one, hand he is kind. | On the one hand he, is kind. | On the one hand he is, kind.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Meiner Meinung nach hat sie recht.“
+ANTWORT: In my opinion, she is right.
+FALSCH: In my, opinion she is right. | In my opinion she, is right. | In my opinion she is, right.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Wenn es regnet, bleiben wir hier.“
+ANTWORT: If it rains, we will stay here.
+FALSCH: If, it rains we will stay here. | If it rains we, will stay here. | If it, rains we will stay here.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Ich glaube, dass er lügt. (Komma?)“
+ANTWORT: I think that he is lying.
+FALSCH: I think, that he is lying. | I think that, he is lying. | I, think that he is lying.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Das zeigt, dass sie Angst hat. (Komma?)“
+ANTWORT: This shows that she is afraid.
+FALSCH: This shows, that she is afraid. | This shows that, she is afraid. | This, shows that she is afraid.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Wir bleiben, wenn es regnet. (Komma?)“
+ANTWORT: We will stay if it rains.
+FALSCH: We will stay, if it rains. | We will stay if, it rains. | We will, stay if it rains.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Obwohl er reich ist, ist er einsam.“
+ANTWORT: Although he is rich, he is lonely.
+FALSCH: Although, he is rich he is lonely. | Although he is rich he, is lonely. | Although he, is rich he is lonely.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Sie lachte und ging. (Komma?)“
+ANTWORT: She laughed and left the room.
+FALSCH: She laughed, and left the room. | She laughed and, left the room. | She, laughed and left the room.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Außerdem hat sie kein Geld.“
+ANTWORT: Furthermore, she has no money.
+FALSCH: Furthermore she, has no money. | Furthermore she has, no money. | Furthermore she has no, money.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Am Ende gewinnt er.“
+ANTWORT: In the end, he wins.
+FALSCH: In the, end he wins. | In the end he, wins. | In, the end he wins.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Mein Vater, der in Rom lebt, ist Koch.“
+ANTWORT: My father, who lives in Rome, is a cook.
+FALSCH: My father who lives in Rome, is a cook. | My father, who lives in Rome is a cook. | My father who, lives in Rome, is a cook.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Weil sie krank war, blieb sie im Bett.“
+ANTWORT: Because she was ill, she stayed in bed.
+FALSCH: Because, she was ill she stayed in bed. | Because she was ill she, stayed in bed. | Because she, was ill she stayed in bed.
+FORM: auswahl
+
+FRAGE: Which sentence is correct? „Es war spät, doch niemand ging.“
+ANTWORT: It was late, yet nobody left.
+FALSCH: It was late yet, nobody left. | It was, late yet nobody left. | It was late yet nobody, left.
+FORM: auswahl
+
+FRAGE: Build the sentence: „Gestern traf ich meinen besten Freund.“
+SATZ: Yesterday I met my best friend.
+EXTRA: meet | have
+
+FRAGE: Build the sentence: „Sie trinkt nie Kaffee.“
+SATZ: She never drinks coffee.
+EXTRA: drink | not
+
+FRAGE: Build the sentence: „Er ist immer freundlich zu anderen.“
+SATZ: He is always friendly to others.
+EXTRA: always is | for
+
+FRAGE: Build the sentence: „Ich mag dieses Lied sehr.“
+SATZ: I like this song very much.
+EXTRA: likes | many
+
+FRAGE: Build the sentence: „Niemand weiß, wo er wohnt.“
+SATZ: Nobody knows where he lives.
+EXTRA: does | live
+
+FRAGE: Build the sentence: „Der Autor beschreibt seine Kindheit in diesem Text.“
+SATZ: The author describes his childhood in this text.
+EXTRA: describe | by
+
+FRAGE: Build the sentence: „Wir fliegen nächsten Sommer nach London.“
+SATZ: We are flying to London next summer.
+EXTRA: in | fly
+
+FRAGE: Build the sentence: „Sie blieb zu Hause, weil sie krank war.“
+SATZ: She stayed at home because she was ill.
+EXTRA: to | is
+
+FRAGE: Build the sentence: „Ich weiß nicht, was sie will.“
+SATZ: I don't know what she wants.
+EXTRA: does | want
+
+FRAGE: Build the sentence: „Der Text wurde von einer jungen Autorin geschrieben.“
+SATZ: The text was written by a young author.
+EXTRA: from | wrote
+
+FRAGE: Build the sentence: „Jeden Morgen liest mein Vater die Zeitung.“
+SATZ: Every morning my father reads the newspaper.
+EXTRA: read | does
+
+FRAGE: Build the sentence: „Das ist das Buch, das mir am besten gefällt.“
+SATZ: This is the book that I like best.
+EXTRA: likes | who
+
+FRAGE: Build the sentence: „Er fragte mich, woher ich komme.“
+SATZ: He asked me where I came from.
+EXTRA: did | come
+
+FRAGE: Build the sentence: „Viele Schüler sind im Unterricht müde.“
+SATZ: Many students are tired in class.
+EXTRA: is | much
+
+FRAGE: Build the sentence: „Sie erklärt ihrer Schwester die Regeln.“
+SATZ: She explains the rules to her sister.
+EXTRA: explain | for
+
+FRAGE: Build the sentence: „Was will der Autor sagen?“
+SATZ: What does the author want to say?
+EXTRA: wants | do
+
+=== ZETTEL ===
+
+FRAGE: Type the English word for „Beziehung“.
+ANTWORT: relationship
+FALSCH: relationchip | relashionship | relationshipp
+
+FRAGE: Type the English word for „Erwartung“.
+ANTWORT: expectation
+FALSCH: expection | expactation | expectacion
+
+FRAGE: Type the English words for „im Gegensatz zu“: ___ his brother
+ANTWORT: in contrast to
+
+FRAGE: Type the English word for „jedoch“ at the beginning of a sentence.
+ANTWORT: however
+
+FRAGE: Type the English words for „Zusammenfassend“: ___, I think ...
+ANTWORT: to sum up
+AUCH RICHTIG: in conclusion | all in all
+
+FRAGE: Type the English word for „beeinflussen“.
+ANTWORT: influence
+AUCH RICHTIG: affect
+
+FRAGE: Type the past tense of „feel“.
+ANTWORT: felt
+FALSCH: feeled | fell | filled
+
+FRAGE: Type the past tense of „think“.
+ANTWORT: thought
+FALSCH: thinked | tought | thougt
+
+FRAGE: Type the past tense of „fall“.
+ANTWORT: fell
+FALSCH: falled | felt | fallen
+
+FRAGE: Type the past tense of „buy“.
+ANTWORT: bought
+FALSCH: buyed | brought | bougt
+
+FRAGE: have – had – ___ („haben“, 3. Form)
+ANTWORT: had
+
+FRAGE: know – knew – ___ („wissen“, 3. Form)
+ANTWORT: known
+FALSCH: knew | knowed | knowen
+
+FRAGE: break – broke – ___ („brechen“, 3. Form)
+ANTWORT: broken
+FALSCH: broke | breaked | brocken
+
+FRAGE: He ___ (carry) the bag. „Er trägt die Tasche.“ (simple present)
+ANTWORT: carries
+FALSCH: carry | carrys | carryes
+
+FRAGE: good ___ maths „gut in Mathe“
+ANTWORT: at
+FALSCH: in | on | by
+
+FRAGE: interested ___ music „interessiert an Musik“
+ANTWORT: in
+FALSCH: on | at | for
+
+FRAGE: She has been here ___ two hours. „seit zwei Stunden“
+ANTWORT: for
+FALSCH: since | from | ago
+
+FRAGE: She has been here ___ Monday. „seit Montag“
+ANTWORT: since
+FALSCH: for | from | ago
+
+FRAGE: They love ___ children. „ihre Kinder“
+ANTWORT: their
+FALSCH: there | they're | theyre
+
+FRAGE: It is ___ late. „zu spät“
+ANTWORT: too
+FALSCH: to | two | so
